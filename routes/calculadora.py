@@ -2,8 +2,9 @@ from flask import Blueprint, render_template, request
 import json
 
 verifica_bp = Blueprint("verifica", __name__)
+homeplay_bp= Blueprint("home",__name__)
 
-@verifica_bp.route("/", methods=["GET", "POST"])
+@verifica_bp.route("/cad", methods=["GET", "POST"])
 def home():
     erro = None
     mensagem = None
@@ -32,4 +33,11 @@ def home():
 
     return render_template("home.html", erro=erro, mensagem=mensagem)
 
+@homeplay_bp.route("/",methods=["GET", "POST"])
+def homeplay():
+   while True:
+    with open ("GuardaPosts.json", "r", encoding="utf-8") as f:
+                json.load(f)
+
+    return render_template("index.html")
 

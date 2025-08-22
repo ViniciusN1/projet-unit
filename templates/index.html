@@ -6,26 +6,14 @@
     <title>Taverna de Vanlhala</title>
 </head>
 <body>
-    <div class="SeguraTudo">
-        <form method="POST" action="/">
-            <div class="informacaoVerifica">
-                <label for="UsuarioMister">Usuário: </label>
-                <input type="text" name="usuario" id="UsuarioMister">
-
-                <label for="SenhaMister">Senha: </label>
-                <input type="password" name="senha" id="SenhaMister">
-            </div>
-
-            <button type="submit">Entrar</button>
-        </form>
-
-        {% if erro %}
-            <p style="color:red">{{ erro }}</p>
-        {% endif %}
-
-        {% if mensagem %}
-            <p style="color:green">{{ mensagem }}</p>
-        {% endif %}
+    <div class="destaquedodia">
+        <input type="text" id="postarTudo">
+        <img src="" alt="CarrosselDePost">
+    </div>
+    <div class="paginaInfinita">
+        <p class="colocarposts" id="colocarposts">
+            <!-----Passa todos os posts------>
+        </p>
     </div>
 </body>
 </html>

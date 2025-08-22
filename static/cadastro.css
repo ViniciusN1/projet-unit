@@ -1,0 +1,24 @@
+body {
+  background: radial-gradient(circle, #b6ffff, #0cb7f2);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.SeguraTudo {
+    text-align: center;
+  align-items: center;
+  font-size: 35px;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  background: radial-gradient(circle, #f1e8f3, #b695c0);
+  border-radius: 50px;
+
+  padding: 100px;
+  width: 420px;
+  box-shadow: 0 4px 25px rgba(0,0,0,0.3);
+}
